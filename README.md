@@ -1,8 +1,8 @@
-# TumbasNasi
+# Tumbas Nasi
 
 A web-based rice-ordering dashboard for a dorm, built with HTML, CSS, JavaScript, Google Sheets, and Google Apps Script.
 
-**Live page:** https://rachelliacs.github.io/tumbasnasi/
+**Live page:** https://tumbas-nasi.netlify.app/
 
 ## Features
 
@@ -38,7 +38,7 @@ Open `index.html` in a browser. It connects to the Web App set in `REPORT_URL`, 
 
 ## Deployment
 
-Every push to `main` deploys the site to GitHub Pages through GitHub Actions.
+The live page is hosted on Netlify. The repository also has a GitHub Actions workflow that deploys every push to `main` to GitHub Pages.
 
 ## Project files
 
