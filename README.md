@@ -1,42 +1,49 @@
-# Tumbas Nasi – Weekly Rice Order Dashboard for Dorm
+# TumbasNasi
 
-Tumbas Nasi is a simple web-based ordering dashboard that collects customer orders using Google Forms and displays them in a weekly calendar layout.
+A web-based rice-ordering dashboard for a dorm, built with HTML, CSS, JavaScript, Google Sheets, and Google Apps Script.
 
-This project was created to help my dorm improve order management, reduce daily confusion, and create a more organized meal tracking system.
+**Live page:** https://rachelliacs.github.io/tumbasnasi/
 
-It is built using **HTML, CSS, and JavaScript**, integrated with **Google Sheets** and **Google Apps Script (Web App)**.
+## Features
 
-## Purpose
+- Order form for morning (`Isuk`), afternoon (`Awan`) and evening (`Sore`) meals across the week
+- Order summary and total price to confirm before sending
+- Today's orders per meal time, with names and the staff on duty
+- Weekly payment recap with portions and totals per person
+- Price per portion and rice details loaded from the sheet settings
+- WhatsApp links to cancel an order or confirm a payment
+- Monthly recap (planned)
 
-- Improve dorm meal order management
-- Reduce daily coordination confusion
-- Provide structured weekly visualization
-- Create a lightweight system without backend server
+## Project goal
 
-## Tech Stack
+To help my dorm improve meal order management, reduce daily coordination confusion and keep a structured weekly record, without a separate backend server.
 
-- HTML
-- CSS
-- JavaScript
-- Google Forms
-- Google Sheets
-- Google Apps Script (Web App)
+1. A user picks meals in the order form on the page.
+2. The page sends the order to a Google Apps Script Web App.
+3. The data is kept in Google Sheets.
+4. The Web App returns JSON, and the page renders the dashboard.
 
-## System Flow
+## Setup
 
-1. User submits order via Google Form
-2. Responses are stored automatically in Google Sheets
-3. Google Apps Script reads the sheet data
-4. Web App endpoint returns JSON
-5. Frontend fetches and renders data into weekly dashboard UI
+```bash
+git clone https://github.com/rachelliacs/tumbasnasi.git
+cd tumbasnasi
+```
 
-## Dashboard Features
+There is nothing to install. This repository does not include the Apps Script code or the Google Sheet. To use your own, change `REPORT_URL` in `index.html` to your Web App URL.
 
-- 📅 Weekly order overview
-- 🌅 Isuk (Morning) orders
-- ☀️ Awan (Afternoon) orders
-- 🌇 Sore (Evening) orders
-- 📊 Weekly recap summary
-- 📆 Monthly recap (planned)
+## Usage
 
-## Author: @rachelliacs
+Open `index.html` in a browser. It connects to the Web App set in `REPORT_URL`, so submitted orders are sent there, including test orders.
+
+## Deployment
+
+Every push to `main` deploys the site to GitHub Pages through GitHub Actions.
+
+## Project files
+
+| File                           | Purpose                                |
+| ------------------------------ | -------------------------------------- |
+| `index.html`                   | Page layout, styles and scripts        |
+| `.github/workflows/static.yml` | Deploys the site to GitHub Pages       |
+| `README.md`                    | Project documentation                  |
